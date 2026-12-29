@@ -4,7 +4,7 @@
 
 番号を選んで、カンで置くだけの福笑いです。絵は手描きです。
 
-- `public/index.html` … アプリ本体
+- `public/index.html`、`app.js`、`app.css` … アプリ本体
 - `functions/` … できた顔の一覧、シェア用ページ、顔カードの画像
 - `public/c/`、`lib/data.js` … 顔カード用の部品（書き出したデータ）
 
