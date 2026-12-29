@@ -9,8 +9,8 @@ export function onRequestGet({ request, params }) {
 <meta name=description content="${desc}"><meta name=robots content=noindex>
 <meta property=og:type content=website><meta property=og:site_name content="ふくわらいメーカー"><meta property=og:title content="${title}"><meta property=og:description content="${desc}">
 <meta property=og:url content="${origin}/f/${c}"><meta property=og:image content="${img}"><meta property=og:image:width content=800><meta property=og:image:height content=420><meta name=twitter:card content=summary_large_image>
-<link rel=icon href=/icon.png>
+<link rel=icon type=image/png href=/favicon.png>
 <link rel=stylesheet href=/app.css>
 <main id=app><h2>へんてこなお顔が、<br>できました。</h2></main><script>SHARED="${c}"</script><script src=/app.js></script></html>`,
-    { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=3600' } })
+    { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' } })
 }
