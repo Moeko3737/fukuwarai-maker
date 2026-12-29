@@ -4,7 +4,7 @@ import { SHARE } from '../../lib/face.js'
 export function onRequestGet({ request, params }) {
   const { origin } = new URL(request.url), c = params.code
   if (!SHARE.test(c)) return Response.redirect(origin + '/', 302)
-  const img = `${origin}/card/${c}.png`, title = 'へんてこなお顔が、できました｜ふくわらいメーカー', desc = '笑う門には、福来たる。へんてこなお顔で、初笑い。'
+  const img = `${origin}/card/${c}.png?v=2`, title = 'へんてこなお顔が、できました｜ふくわらいメーカー', desc = '笑う門には、福来たる。へんてこなお顔で、初笑い。'
   return new Response(`<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>${title}</title>
 <meta name=description content="${desc}"><meta name=robots content=noindex>
 <meta property=og:type content=website><meta property=og:site_name content="ふくわらいメーカー"><meta property=og:title content="${title}"><meta property=og:description content="${desc}">
