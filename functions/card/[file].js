@@ -1,9 +1,9 @@
 import { card } from '../../lib/card.js'
-import { FACE } from '../../lib/face.js'
+import { SHARE } from '../../lib/face.js'
 
 export async function onRequestGet({ request, params, env, waitUntil }) {
   const m = /^(.+)\.png$/.exec(params.file), url = new URL(request.url)
-  if (!m || !FACE.test(m[1])) return new Response('Not found', { status: 404 })
+  if (!m || !SHARE.test(m[1])) return new Response('Not found', { status: 404 })
   const key = new Request(url.origin + url.pathname), hit = await caches.default.match(key)
   if (hit) return hit
   const res = new Response(await card(m[1], env, url.origin), { headers: { 'content-type': 'image/png', 'cache-control': 'public, max-age=31536000, immutable' } })
